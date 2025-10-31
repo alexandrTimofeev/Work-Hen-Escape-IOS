@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e37024919424764fbb243893f74ae5f, type: 3}
+  m_Name: HorizontalPatternGenerator
+  m_EditorClassIdentifier: 
+  patterns:
+  - {fileID: 8320012235343270978, guid: d675bf5425165d74d8124754cedcf6f6, type: 3}
+  - {fileID: 529741551122308140, guid: 497977ddcb9b7fe459794082852ade12, type: 3}
+  - {fileID: 4159553819139918769, guid: aed80be8b4b358045830d64fb3e6d1f5, type: 3}
+  - {fileID: 5289792734213717713, guid: c3e5ea2cd35cf3444941203101e208e3, type: 3}
+  - {fileID: 5598790535155254676, guid: cab63e6cc0bd47849889d4feab9cf883, type: 3}
+  - {fileID: 1339346215038848816, guid: aa74f7dbc9cdd374291834b17971b61d, type: 3}
+  seedKey: 12346
+  distance: 16
+  startPoint: {x: 5, y: 0, z: 0}

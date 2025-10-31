@@ -1,0 +1,404 @@
+fileFormatVersion: 2
+guid: 3e22fbf1507d4824db895fe7271f1a35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4823429500297994250
+    second: AchivsLock_0
+  - first:
+      213: 4931380407137513020
+    second: AchivsLock_1
+  - first:
+      213: -1855194659017900368
+    second: AchivsLock_2
+  - first:
+      213: 9026293715436338343
+    second: AchivsLock_3
+  - first:
+      213: -7067377305566566901
+    second: AchivsLock_4
+  - first:
+      213: -5711927878612397529
+    second: AchivsLock_5
+  - first:
+      213: 2124812464322750171
+    second: AchivsLock_6
+  - first:
+      213: 7987024752664648480
+    second: AchivsLock_7
+  - first:
+      213: -2550733440379919953
+    second: AchivsLock_8
+  - first:
+      213: -9079084064602906857
+    second: AchivsLock_9
+  - first:
+      213: -368180370970022748
+    second: AchivsLock_10
+  - first:
+      213: -8887943225976756964
+    second: AchivsLock_11
+  - first:
+      213: 3012501305484293783
+    second: AchivsLock_12
+  - first:
+      213: -1945647565189077570
+    second: AchivsLock_13
+  - first:
+      213: -855397957645113348
+    second: AchivsLock_14
+  - first:
+      213: 970156439499592281
+    second: AchivsLock_15
+  - first:
+      213: -2381679375576196282
+    second: AchivsLock_16
+  - first:
+      213: -1698331274784728019
+    second: AchivsLock_17
+  - first:
+      213: -1561428439134659476
+    second: AchivsLock_18
+  - first:
+      213: 885184461647779776
+    second: AchivsLock_19
+  - first:
+      213: -6900307860242098959
+    second: AchivsLock_20
+  - first:
+      213: -3641079518545680563
+    second: AchivsLock_21
+  - first:
+      213: 8750454319295726601
+    second: AchivsLock_22
+  - first:
+      213: 7832608313714128938
+    second: AchivsLock_23
+  - first:
+      213: 8483611724577900863
+    second: AchivsLock_24
+  - first:
+      213: -8781765291655240161
+    second: AchivsLock_25
+  - first:
+      213: 1444198373777420091
+    second: AchivsLock_26
+  - first:
+      213: 218868084730919174
+    second: AchivsLock_27
+  - first:
+      213: 352766085364783947
+    second: AchivsLock_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AchivsLock_0
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 973
+        width: 376
+        height: 518
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00e66c239340f240800000000000000
+      internalID: 4823429500297994250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AchivsLock_1
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1030
+        width: 425
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ea0cb4a58cf6440800000000000000
+      internalID: 4931380407137513020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AchivsLock_2
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 547
+        width: 335
+        height: 404
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be390079460146e0800000000000000
+      internalID: -1855194659017900368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AchivsLock_3
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 533
+        width: 425
+        height: 461
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac7ce29f46d34d70800000000000000
+      internalID: 9026293715436338343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AchivsLock_4
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 71
+        width: 362
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b062c0009c1abed90800000000000000
+      internalID: -7067377305566566901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AchivsLock_5
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 63
+        width: 442
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72258a48bd72bb0b0800000000000000
+      internalID: -5711927878612397529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1182075df83c2854b87a700d6b9b1ad2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AchivsLock_0: 4823429500297994250
+      AchivsLock_1: 4931380407137513020
+      AchivsLock_10: -368180370970022748
+      AchivsLock_11: -8887943225976756964
+      AchivsLock_12: 3012501305484293783
+      AchivsLock_13: -1945647565189077570
+      AchivsLock_14: -855397957645113348
+      AchivsLock_15: 970156439499592281
+      AchivsLock_16: -2381679375576196282
+      AchivsLock_17: -1698331274784728019
+      AchivsLock_18: -1561428439134659476
+      AchivsLock_19: 885184461647779776
+      AchivsLock_2: -1855194659017900368
+      AchivsLock_20: -6900307860242098959
+      AchivsLock_21: -3641079518545680563
+      AchivsLock_22: 8750454319295726601
+      AchivsLock_23: 7832608313714128938
+      AchivsLock_24: 8483611724577900863
+      AchivsLock_25: -8781765291655240161
+      AchivsLock_26: 1444198373777420091
+      AchivsLock_27: 218868084730919174
+      AchivsLock_28: 352766085364783947
+      AchivsLock_3: 9026293715436338343
+      AchivsLock_4: -7067377305566566901
+      AchivsLock_5: -5711927878612397529
+      AchivsLock_6: 2124812464322750171
+      AchivsLock_7: 7987024752664648480
+      AchivsLock_8: -2550733440379919953
+      AchivsLock_9: -9079084064602906857
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

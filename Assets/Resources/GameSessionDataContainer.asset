@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 977f2bab01538ca42a781aaab5c4171f, type: 3}
+  m_Name: GameSessionDataContainer
+  m_EditorClassIdentifier: 
+  HealthContainer:
+    Title: Health
+    _value: 3
+    _clampRange: {x: 0, y: 4}
+  speedGame: 1
+  upSpeedAtPhase: 0.2
+  TimerPhase: 30
+  AnGroundBonus: 0
+  IsUseLevels: 0
+  IsUseStars: 0
+  StandartLevelData: 
+  progressType: 3
+  distToNextPhase: 50
+  ScoreNextPhase: 2000
+  NextPhaseVFX: {fileID: 3953947809182634851, guid: ed7ff53f3713ae640891b76e826ba9ce, type: 3}
+  timerDirection: 0

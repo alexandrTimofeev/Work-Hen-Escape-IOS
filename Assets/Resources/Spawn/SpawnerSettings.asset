@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8b747b46125cfc41a823c28571c40af, type: 3}
+  m_Name: SpawnerSettings
+  m_EditorClassIdentifier: 
+  Phases:
+  - Instructions:
+    - id: Enemy
+      Items:
+      - Prefab: {fileID: 3907523385048795395, guid: fe4a2e221b0980e458622814c8c14986, type: 3}
+        Probability: 1
+      SpawnInterval: {x: 3, y: 6}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 8586921220310194174, guid: 75fcf182e529ab442b83911493318162, type: 3}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.5
+      spawnScale: 1
+    - id: Eggs
+      Items:
+      - Prefab: {fileID: 7153718401964275452, guid: 309485bf65d2b0f4b85ff9335becf363, type: 3}
+        Probability: 1
+      - Prefab: {fileID: 2852283894103067331, guid: 0ab757d78137677459cb0d4d0e4c0e42, type: 3}
+        Probability: 0.13
+      - Prefab: {fileID: 7329823095007516892, guid: 5d590ee3dd9f7b546bd51163e927cad2, type: 3}
+        Probability: 0.25
+      - Prefab: {fileID: 6796272806473046200, guid: f412a1a112bcc38428105ebdb6378975, type: 3}
+        Probability: 0.35
+      SpawnInterval: {x: 7, y: 10}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 0}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.5
+      spawnScale: 1
+    - id: Floor
+      Items:
+      - Prefab: {fileID: 5685841239070283840, guid: a03808c20bd42bc4396f139af25350d7, type: 3}
+        Probability: 1
+      SpawnInterval: {x: 5, y: 5}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 0}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.1
+      spawnScale: 1
+  - Instructions:
+    - id: Enemy
+      Items:
+      - Prefab: {fileID: 3907523385048795395, guid: fe4a2e221b0980e458622814c8c14986, type: 3}
+        Probability: 1
+      - Prefab: {fileID: 918980796524474663, guid: 0b698e5434b105f488997e4612f62087, type: 3}
+        Probability: 1
+      SpawnInterval: {x: 3, y: 6}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 8586921220310194174, guid: 75fcf182e529ab442b83911493318162, type: 3}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.5
+      spawnScale: 1
+    - id: Eggs
+      Items:
+      - Prefab: {fileID: 7153718401964275452, guid: 309485bf65d2b0f4b85ff9335becf363, type: 3}
+        Probability: 1
+      - Prefab: {fileID: 2852283894103067331, guid: 0ab757d78137677459cb0d4d0e4c0e42, type: 3}
+        Probability: 0.13
+      - Prefab: {fileID: 7329823095007516892, guid: 5d590ee3dd9f7b546bd51163e927cad2, type: 3}
+        Probability: 0.4
+      - Prefab: {fileID: 6796272806473046200, guid: f412a1a112bcc38428105ebdb6378975, type: 3}
+        Probability: 0.35
+      SpawnInterval: {x: 7, y: 10}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 0}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.5
+      spawnScale: 1
+    - id: Floor
+      Items:
+      - Prefab: {fileID: 5685841239070283840, guid: a03808c20bd42bc4396f139af25350d7, type: 3}
+        Probability: 1
+      SpawnInterval: {x: 5, y: 5}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 0}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.1
+      spawnScale: 1
+  - Instructions:
+    - id: Enemy
+      Items:
+      - Prefab: {fileID: 3907523385048795395, guid: fe4a2e221b0980e458622814c8c14986, type: 3}
+        Probability: 1
+      - Prefab: {fileID: 918980796524474663, guid: 0b698e5434b105f488997e4612f62087, type: 3}
+        Probability: 1
+      - Prefab: {fileID: 1682705693798509522, guid: 243f36c03b6cf8c459f572e1b87d10ee, type: 3}
+        Probability: 0.5
+      - Prefab: {fileID: 638951425012686188, guid: bbfbc339052b4324a9b66a7a96c5e9ed, type: 3}
+        Probability: 0.5
+      SpawnInterval: {x: 3, y: 6}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 8586921220310194174, guid: 75fcf182e529ab442b83911493318162, type: 3}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.5
+      spawnScale: 1
+    - id: Eggs
+      Items:
+      - Prefab: {fileID: 7153718401964275452, guid: 309485bf65d2b0f4b85ff9335becf363, type: 3}
+        Probability: 1
+      - Prefab: {fileID: 2852283894103067331, guid: 0ab757d78137677459cb0d4d0e4c0e42, type: 3}
+        Probability: 0.13
+      - Prefab: {fileID: 7329823095007516892, guid: 5d590ee3dd9f7b546bd51163e927cad2, type: 3}
+        Probability: 0.4
+      - Prefab: {fileID: 6796272806473046200, guid: f412a1a112bcc38428105ebdb6378975, type: 3}
+        Probability: 0.35
+      SpawnInterval: {x: 7, y: 10}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 0}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.5
+      spawnScale: 1
+    - id: Floor
+      Items:
+      - Prefab: {fileID: 5685841239070283840, guid: a03808c20bd42bc4396f139af25350d7, type: 3}
+        Probability: 1
+      SpawnInterval: {x: 5, y: 5}
+      spawnSpecialCount: -1
+      spawnSpecial:
+        Prefab: {fileID: 0}
+        Probability: 1
+      spawnAnimation: 0
+      durarion: 0.1
+      spawnScale: 1
+  SpeedChangeOnNext: 0.15
+  spawnPhasesChange: {fileID: 0}

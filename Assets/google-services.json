@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336021158094",
+    "project_id": "henescape",
+    "storage_bucket": "henescape.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336021158094:android:7994452518bbf7ba5cf89f",
+        "android_client_info": {
+          "package_name": "com.Snk.HenEscape"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAbZbgD_YOUtX_UW5DypH3Qnx7dDnKo5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

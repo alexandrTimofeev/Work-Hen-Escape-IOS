@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da7dc7510d721b0488c13e58c4157800, type: 3}
+  m_Name: AchievimentsData
+  m_EditorClassIdentifier: Assembly-CSharp::AchievimentsData
+  allAchiviements:
+  - Info:
+      ID: BigScore
+      Title: BigScore
+      InfoTxt: "<color=yellow>High Score Master</color>\\n Score 50,000 points and
+        prove you\u2019re a legend!"
+      spriteYes: {fileID: 5094727058334343713, guid: 3fb3fde5ba80be944879b23eb10abffa, type: 3}
+      spriteNo: {fileID: 4823429500297994250, guid: 3e22fbf1507d4824db895fe7271f1a35, type: 3}
+      AnotherSprites: []
+    achievementBehaviour:
+      rid: 5042413793848590576
+  - Info:
+      ID: MinuteInvictible
+      Title: MinuteInvictible
+      InfoTxt: <color=yellow>Untouchable</color>\n Take no damage for one minute
+        and show your dodging skills!
+      spriteYes: {fileID: -7562294238670262830, guid: 3fb3fde5ba80be944879b23eb10abffa, type: 3}
+      spriteNo: {fileID: 4931380407137513020, guid: 3e22fbf1507d4824db895fe7271f1a35, type: 3}
+      AnotherSprites: []
+    achievementBehaviour:
+      rid: 5042413819314307167
+  - Info:
+      ID: TwoMinuteOneLife
+      Title: TwoMinuteOneLife
+      InfoTxt: "<color=yellow>One Life Hero</color>\\n Survive two minutes with one
+        life \u2014 on the edge but alive!"
+      spriteYes: {fileID: 427551502854828203, guid: 3fb3fde5ba80be944879b23eb10abffa, type: 3}
+      spriteNo: {fileID: -1855194659017900368, guid: 3e22fbf1507d4824db895fe7271f1a35, type: 3}
+      AnotherSprites: []
+    achievementBehaviour:
+      rid: 5042413819314307168
+  - Info:
+      ID: TenHealth
+      Title: TenHealth
+      InfoTxt: <color=yellow>Life Collector</color>\n Gather 10 life bonuses and
+        become a true collector!
+      spriteYes: {fileID: 3566750021345494776, guid: 3fb3fde5ba80be944879b23eb10abffa, type: 3}
+      spriteNo: {fileID: 9026293715436338343, guid: 3e22fbf1507d4824db895fe7271f1a35, type: 3}
+      AnotherSprites: []
+    achievementBehaviour:
+      rid: 5042413819314307169
+  - Info:
+      ID: NoHealth
+      Title: NoHealth
+      InfoTxt: "<color=yellow>No Pickups Challenge</color>\\n Beat the level without
+        grabbing a single life \u2014 go all in!"
+      spriteYes: {fileID: 3914369994043255197, guid: 3fb3fde5ba80be944879b23eb10abffa, type: 3}
+      spriteNo: {fileID: -7067377305566566901, guid: 3e22fbf1507d4824db895fe7271f1a35, type: 3}
+      AnotherSprites: []
+    achievementBehaviour:
+      rid: 5042413819314307170
+  - Info:
+      ID: AlwaysAllCharge
+      Title: AlwaysAllCharge
+      InfoTxt: "<color=yellow>Full Jump Power</color>\\n Always use your full jump
+        charge \u2014 no half measures!"
+      spriteYes: {fileID: 7961162732144243805, guid: 3fb3fde5ba80be944879b23eb10abffa, type: 3}
+      spriteNo: {fileID: -5711927878612397529, guid: 3e22fbf1507d4824db895fe7271f1a35, type: 3}
+      AnotherSprites: []
+    achievementBehaviour:
+      rid: 5042413819314307172
+  references:
+    version: 2
+    RefIds:
+    - rid: 5042413793848590576
+      type: {class: SimpleAchievementBehaviour, ns: , asm: Assembly-CSharp}
+      data:
+        IDBehaviour: BigScore
+        ProgressType: 0
+        EndValue: 0
+    - rid: 5042413819314307167
+      type: {class: SimpleAchievementBehaviour, ns: , asm: Assembly-CSharp}
+      data:
+        IDBehaviour: MinuteInvictible
+        ProgressType: 0
+        EndValue: 0
+    - rid: 5042413819314307168
+      type: {class: SimpleAchievementBehaviour, ns: , asm: Assembly-CSharp}
+      data:
+        IDBehaviour: TwoMinuteOneLife
+        ProgressType: 0
+        EndValue: 0
+    - rid: 5042413819314307169
+      type: {class: SimpleAchievementBehaviour, ns: , asm: Assembly-CSharp}
+      data:
+        IDBehaviour: TenHealth
+        ProgressType: 0
+        EndValue: 0
+    - rid: 5042413819314307170
+      type: {class: SimpleAchievementBehaviour, ns: , asm: Assembly-CSharp}
+      data:
+        IDBehaviour: NoHealth
+        ProgressType: 0
+        EndValue: 0
+    - rid: 5042413819314307172
+      type: {class: SimpleAchievementBehaviour, ns: , asm: Assembly-CSharp}
+      data:
+        IDBehaviour: AlwaysAllCharge
+        ProgressType: 0
+        EndValue: 0
